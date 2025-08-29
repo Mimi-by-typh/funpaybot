@@ -1,0 +1,950 @@
+{
+    "countries": {
+        "RU": {
+            "name": "Россия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "US": {
+            "name": "США",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GB": {
+            "name": "Великобритания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "DE": {
+            "name": "Германия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "FR": {
+            "name": "Франция",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IT": {
+            "name": "Италия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ES": {
+            "name": "Испания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PL": {
+            "name": "Польша",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "UA": {
+            "name": "Украина",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BY": {
+            "name": "Беларусь",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KZ": {
+            "name": "Казахстан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "UZ": {
+            "name": "Узбекистан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KG": {
+            "name": "Кыргызстан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TJ": {
+            "name": "Таджикистан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TM": {
+            "name": "Туркменистан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AZ": {
+            "name": "Азербайджан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AM": {
+            "name": "Армения",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GE": {
+            "name": "Грузия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MD": {
+            "name": "Молдова",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "EE": {
+            "name": "Эстония",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LV": {
+            "name": "Латвия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LT": {
+            "name": "Литва",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CZ": {
+            "name": "Чехия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SK": {
+            "name": "Словакия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "HU": {
+            "name": "Венгрия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "RO": {
+            "name": "Румыния",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BG": {
+            "name": "Болгария",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "HR": {
+            "name": "Хорватия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SI": {
+            "name": "Словения",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AT": {
+            "name": "Австрия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CH": {
+            "name": "Швейцария",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NL": {
+            "name": "Нидерланды",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BE": {
+            "name": "Бельгия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LU": {
+            "name": "Люксембург",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IE": {
+            "name": "Ирландия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "DK": {
+            "name": "Дания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NO": {
+            "name": "Норвегия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SE": {
+            "name": "Швеция",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "FI": {
+            "name": "Финляндия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IS": {
+            "name": "Исландия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CA": {
+            "name": "Канада",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MX": {
+            "name": "Мексика",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BR": {
+            "name": "Бразилия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AR": {
+            "name": "Аргентина",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CL": {
+            "name": "Чили",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CO": {
+            "name": "Колумбия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PE": {
+            "name": "Перу",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "VE": {
+            "name": "Венесуэла",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "EC": {
+            "name": "Эквадор",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "UY": {
+            "name": "Уругвай",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PY": {
+            "name": "Парагвай",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BO": {
+            "name": "Боливия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GY": {
+            "name": "Гайана",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SR": {
+            "name": "Суринам",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GF": {
+            "name": "Французская Гвиана",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "FK": {
+            "name": "Фолклендские острова",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AU": {
+            "name": "Австралия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NZ": {
+            "name": "Новая Зеландия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "FJ": {
+            "name": "Фиджи",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PG": {
+            "name": "Папуа-Новая Гвинея",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NC": {
+            "name": "Новая Каледония",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "VU": {
+            "name": "Вануату",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SB": {
+            "name": "Соломоновы Острова",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TO": {
+            "name": "Тонга",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "WS": {
+            "name": "Самоа",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KI": {
+            "name": "Кирибати",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TV": {
+            "name": "Тувалу",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NR": {
+            "name": "Науру",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PW": {
+            "name": "Палау",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MH": {
+            "name": "Маршалловы Острова",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "FM": {
+            "name": "Микронезия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "JP": {
+            "name": "Япония",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KR": {
+            "name": "Южная Корея",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CN": {
+            "name": "Китай",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TW": {
+            "name": "Тайвань",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "HK": {
+            "name": "Гонконг",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MO": {
+            "name": "Макао",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SG": {
+            "name": "Сингапур",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MY": {
+            "name": "Малайзия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TH": {
+            "name": "Таиланд",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "VN": {
+            "name": "Вьетнам",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PH": {
+            "name": "Филиппины",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ID": {
+            "name": "Индонезия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MM": {
+            "name": "Мьянма",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LA": {
+            "name": "Лаос",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KH": {
+            "name": "Камбоджа",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BN": {
+            "name": "Бруней",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TL": {
+            "name": "Восточный Тимор",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IN": {
+            "name": "Индия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PK": {
+            "name": "Пакистан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BD": {
+            "name": "Бангладеш",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LK": {
+            "name": "Шри-Ланка",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NP": {
+            "name": "Непал",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BT": {
+            "name": "Бутан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MV": {
+            "name": "Мальдивы",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AF": {
+            "name": "Афганистан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IR": {
+            "name": "Иран",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IQ": {
+            "name": "Ирак",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SY": {
+            "name": "Сирия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LB": {
+            "name": "Ливан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "JO": {
+            "name": "Иордания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "IL": {
+            "name": "Израиль",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PS": {
+            "name": "Палестина",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SA": {
+            "name": "Саудовская Аравия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "YE": {
+            "name": "Йемен",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "OM": {
+            "name": "Оман",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AE": {
+            "name": "ОАЭ",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "QA": {
+            "name": "Катар",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BH": {
+            "name": "Бахрейн",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KW": {
+            "name": "Кувейт",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TR": {
+            "name": "Турция",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CY": {
+            "name": "Кипр",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GR": {
+            "name": "Греция",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MT": {
+            "name": "Мальта",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "PT": {
+            "name": "Португалия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ZA": {
+            "name": "ЮАР",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "EG": {
+            "name": "Египет",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LY": {
+            "name": "Ливия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TN": {
+            "name": "Тунис",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "DZ": {
+            "name": "Алжир",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MA": {
+            "name": "Марокко",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "EH": {
+            "name": "Западная Сахара",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MR": {
+            "name": "Мавритания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ML": {
+            "name": "Мали",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BF": {
+            "name": "Буркина-Фасо",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NE": {
+            "name": "Нигер",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TD": {
+            "name": "Чад",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SD": {
+            "name": "Судан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SS": {
+            "name": "Южный Судан",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ET": {
+            "name": "Эфиопия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ER": {
+            "name": "Эритрея",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "DJ": {
+            "name": "Джибути",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SO": {
+            "name": "Сомали",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KE": {
+            "name": "Кения",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TZ": {
+            "name": "Танзания",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "UG": {
+            "name": "Уганда",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "RW": {
+            "name": "Руанда",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BI": {
+            "name": "Бурунди",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MZ": {
+            "name": "Мозамбик",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ZW": {
+            "name": "Зимбабве",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ZM": {
+            "name": "Замбия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MW": {
+            "name": "Малави",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BW": {
+            "name": "Ботсвана",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NA": {
+            "name": "Намибия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LS": {
+            "name": "Лесото",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SZ": {
+            "name": "Эсватини",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MG": {
+            "name": "Мадагаскар",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "MU": {
+            "name": "Маврикий",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SC": {
+            "name": "Сейшелы",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "KM": {
+            "name": "Коморские острова",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "RE": {
+            "name": "Реюньон",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "YT": {
+            "name": "Майотта",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "ST": {
+            "name": "Сан-Томе и Принсипи",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CV": {
+            "name": "Кабо-Верде",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GW": {
+            "name": "Гвинея-Бисау",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GN": {
+            "name": "Гвинея",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SL": {
+            "name": "Сьерра-Леоне",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "LR": {
+            "name": "Либерия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CI": {
+            "name": "Кот-д'Ивуар",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GH": {
+            "name": "Гана",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "TG": {
+            "name": "Того",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "BJ": {
+            "name": "Бенин",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "NG": {
+            "name": "Нигерия",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CM": {
+            "name": "Камерун",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CF": {
+            "name": "ЦАР",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GQ": {
+            "name": "Экваториальная Гвинея",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GA": {
+            "name": "Габон",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CG": {
+            "name": "Республика Конго",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "CD": {
+            "name": "ДР Конго",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "AO": {
+            "name": "Ангола",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "SN": {
+            "name": "Сенегал",
+            "min_price": 1,
+            "max_price": 200
+        },
+        "GM": {
+            "name": "Гамбия",
+            "min_price": 1,
+            "max_price": 200
+        }
+    },
+    "administrators": [
+        7846290046
+    ],
+    "blocked_users": [],
+    "auto_returns": true,
+    "lolz_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzUxMiJ9.eyJzdWIiOjY3MzI0ODksImlzcyI6Imx6dCIsImlhdCI6MTc1NjQ3NTQxMSwianRpIjoiODQwMzY5Iiwic2NvcGUiOiJiYXNpYyByZWFkIHBvc3QgY29udmVyc2F0ZSBwYXltZW50IGludm9pY2UgY2hhdGJveCBtYXJrZXQifQ.GxMEybsjzcLdz49SLxT5vOlj6PKTjf3ggY0we-xnAPEMhvJCBS5E_Zdo6GX3XPJ-eCCG8ac63z2hrG4Pa7HcSj3g1oF4X9kSCnhpffGkAsABwTsha9Vr2VTlRWndj8df4_q8noK4s9SNOEMUIqO_Yx1gqXOYqg57BikqO7ozJZk",
+    "origins": [
+        "autoreg",
+        "samoreg",
+        "personal"
+    ],
+    "purchase_template": "💸 БЛАГОДАРИМ ЗА ОПЛАТУ! 💸\n⚠️ Перед получением кода:\n✅ Включите VPN той страны которую вы купили (только при 1 входе)\n✅ Запустите запись экрана (чтобы в случае бана мы могли сделать замену)\n📌 Важные правила:\n🔸 Не меняйте почту в первые 24 часа!\n🔸 Не включайте 2FA в первые 24 часа!\n\n📳 Данные для входа:\nТелефон: {phone}\n\n📨 Чтобы получить код подтверждения:\n👉 Отправьте в этот чат:\n{cd_commands}",
+    "code_template": "🍀 Ваш код для входа в Telegram: {code}\n\n💚 - Спасибо за покупку, не забудь подтвердить заказ: {order_link}\n\n☀️ - Также если не сложно оставьте пожалуйста отзыв.\n\nЗаказ выполнен. Пожалуйста, зайдите в раздел «Покупки», выберите его в списке и нажмите кнопку «Подтвердить выполнение заказа».\n",
+    "orders_profit": {
+        "QNP6M6MZ": {
+            "fp_sum": 40.0,
+            "fp_net": 38.8,
+            "lolz_cost": 24,
+            "profit": 14.799999999999997,
+            "country": "US",
+            "date": "2025-08-28 20:27:03"
+        },
+        "FKJVFZH1": {
+            "fp_sum": 45.0,
+            "fp_net": 43.65,
+            "lolz_cost": 19,
+            "profit": 24.65,
+            "country": "MM",
+            "date": "2025-08-30 02:01:30"
+        },
+        "Q8MNUCUL": {
+            "fp_sum": 35.0,
+            "fp_net": 33.949999999999996,
+            "lolz_cost": 20,
+            "profit": 13.949999999999996,
+            "country": "US",
+            "date": "2025-08-30 04:13:04"
+        },
+        "YKMBTX91": {
+            "fp_sum": 35.0,
+            "fp_net": 33.949999999999996,
+            "lolz_cost": 20,
+            "profit": 13.949999999999996,
+            "country": "US",
+            "date": "2025-08-30 04:13:26"
+        },
+        "UQQBEEUQ": {
+            "fp_sum": 36.0,
+            "fp_net": 34.92,
+            "lolz_cost": 33,
+            "profit": 1.9200000000000017,
+            "country": "ID",
+            "date": "2025-08-30 04:13:54"
+        },
+        "HYELGGH9": {
+            "fp_sum": 36.0,
+            "fp_net": 34.92,
+            "lolz_cost": 33,
+            "profit": 1.9200000000000017,
+            "country": "ID",
+            "date": "2025-08-30 04:27:07"
+        },
+        "SRKLGKKX": {
+            "fp_sum": 36.0,
+            "fp_net": 34.92,
+            "lolz_cost": 33,
+            "profit": 1.9200000000000017,
+            "country": "ID",
+            "date": "2025-08-30 04:29:13"
+        }
+    },
+    "buy_cheapest": true,
+    "check_accounts": true,
+    "low_balance_threshold": 100,
+    "buy_geo_spamblock": false,
+    "buy_spamblock": false,
+    "multi_account_delivery": false,
+    "auto_deactivate_tg_lots_on_api_fail": true,
+    "notify_api_check": false,
+    "notifications": {
+        "success": true,
+        "error": true,
+        "code_request": true,
+        "refund": true,
+        "low_balance": true
+    }
+}

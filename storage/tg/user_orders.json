@@ -1,0 +1,53 @@
+{
+    "user_orders": {
+        "Gdgsgshhjdh": {
+            "QNP6M6MZ_1": {
+                "phone": "12544282592",
+                "item_id": 186147049
+            }
+        },
+        "ILYSHAEPTA": {
+            "FKJVFZH1_1": {
+                "phone": "959785750257",
+                "item_id": 186340586
+            }
+        },
+        "OtvratitelniyKorol": {
+            "Q8MNUCUL_1": {
+                "phone": "16069007345",
+                "item_id": 186309991
+            },
+            "HYELGGH9_1": {
+                "phone": "6285755256243",
+                "item_id": 186278876
+            }
+        },
+        "Banilinka": {
+            "YKMBTX91_1": {
+                "phone": "16076698543",
+                "item_id": 186310015
+            }
+        },
+        "Danil1Gridnev": {
+            "UQQBEEUQ_1": {
+                "phone": "6283832885967",
+                "item_id": 186259767
+            }
+        },
+        "zxcghoulik": {
+            "SRKLGKKX_1": {
+                "phone": "6283832885998",
+                "item_id": 186259784
+            }
+        }
+    },
+    "phone_users": {
+        "12544282592": "Gdgsgshhjdh",
+        "959785750257": "ILYSHAEPTA",
+        "16069007345": "OtvratitelniyKorol",
+        "16076698543": "Banilinka",
+        "6283832885967": "Danil1Gridnev",
+        "6285755256243": "OtvratitelniyKorol",
+        "6283832885998": "zxcghoulik"
+    }
+}
